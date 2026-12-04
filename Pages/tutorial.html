@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>HTML Tutorial</title>
+<link rel="stylesheet" href="style1.css">
 
 </head>
 
 <body>
     <header>
     <nav>
-        <a href="index.html">Home</a>   |
-        <a href="introduction.html">Introduction</a> |
-        <a href="index2.html">Tutorial vol2</a>  |
-        <a href="Contact.html">Contact</a>
+        <a class="btn" href="index.html">Home</a>
+        <a class="btn" href="introduction.html">Introduction</a> 
+        <a class="btn" href="index2.html">Tutorial vol2</a>  
+        <a class="btn" href="Contact.html">Contact</a>
     </nav>
     
 <h1>Building My First HTML Website</h1>
@@ -26,6 +27,7 @@ purpose of each section of code.
 </header>
 
 <main>
+    <div class="section">
 <h2>1. HTML Document Structure</h2>
 
 
@@ -39,8 +41,9 @@ The <strong>DOCTYPE</strong> declaration tells the browser that the
 document uses HTML5. This is the first step in our journey.
 The <strong>html</strong> element is the container of the webpage. 
 </p>
+</div>
 
-
+<div class="section">
 <h2>2. Head Section</h2>
 
 <pre>
@@ -63,7 +66,9 @@ The head section contains information about the webpage.
 <li>Viewport makes the site responsive.</li>
 <li>Title appears in the browser tab.</li>
 </ul>
+</div>
 
+<div class="section">
 <h2>3. Main Heading</h2>
 
 <pre>
@@ -72,7 +77,9 @@ The head section contains information about the webpage.
 <p>
 The h1 element creates the main heading of the page.
 </p>
+</div>
 
+<div class="section">
 <h2>4. Navigation Links</h2>
 
 <pre>
@@ -86,8 +93,9 @@ The h1 element creates the main heading of the page.
 <p>
 Anchor tags create hyperlinks that allow users to move between pages.
 </p>
+</div>
 
-
+<div class="section">
 <h2>5. Horizontal Rule</h2>
 
 
@@ -99,8 +107,9 @@ Anchor tags create hyperlinks that allow users to move between pages.
 <p>
 The hr element creates a horizontal line used to separate content.
 </p>
+</div>
 
-
+<div class="section">
 <h2>6. Miscellaneous Elements</h2>
 
 <pre>
@@ -143,8 +152,10 @@ The <strong><del>delete</del></strong> tag indicates deleted text.
 The <strong><u>underlined</u></strong> tag underlines text.
 The <strong><sub>subscript</sub></strong> tag creates subscript text.
 The <strong><sup>superscript</sup></strong> tag creates superscript text.
+</div>
 
 
+<div class="section">
 <h2>7. Displaying Images</h2>
 
 <pre>
@@ -164,9 +175,11 @@ This is an image
 Example of an image with a caption.
 <figure>
     <img src="../assets/image7.jpg"
-         alt="Historic canal city illustration-error"
-         width="500"
-         height="600">
+         alt="Historic canal city illustration-error";
+         width="500";
+         height: auto;
+         max-width: 100%;
+         border-radius: 10px;>
     <figcaption>
         <b>Historic canal city illustrastion</b>
     </figcaption>
@@ -178,7 +191,9 @@ Example of an image with a caption.
     <li>the alt tag prints an error text incase of an error</li>
     <li>width and height tags control the frame size</li>
 </ul>
+</div>
 
+<div class="section">
 <h2>8. Audio Player</h2>
 
 
@@ -197,7 +212,11 @@ Example of an audio player:
     <audio controls autoplay loop>
         <source src="../assets/audio.mp3" type="audio/mp3"> 
     </audio>
+</div>
 
+
+
+<div class="section">   
 <h2>9. Video Player</h2>
 
 
@@ -227,9 +246,10 @@ Example of a video player:
 <li>loop = Repeats continuously</li>
 <li>width = controls the width of the frame</li>
 </ul>
+</div> 
 
+<div class="section">
 <h2>10. Google Maps Embed</h2>
-
 
 <pre>
 &lt;iframe
@@ -245,7 +265,10 @@ The iframe embeds a Google Map directly into the webpage.
 Example of a Google Map embed:
     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4853.624037005969!2d38.75838807586889!3d9.030625791030603!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85f0f9a06d85%3A0x4331551f2e0d81cb!2sAmerican%20College%20of%20Technology%20(ACT)%2C%20Addis%20Ababa%2C%20Ethiopia!5e1!3m2!1sen!2set!4v1793820341045!5m2!1sen!2set" 
         width="200" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
 
+
+<div class="section">
 <h2>11. YouTube Embed</h2>
 
 
@@ -262,8 +285,10 @@ The iframe can also embed YouTube videos inside the webpage.
 </p>
 Example of a YouTube embed:
     <iframe width="200" height="200" src="https://www.youtube.com/embed/zkg_EILRgkI?si=q5efHYEWx1ujy_uj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 
+<div class="section">    
 <h2>12.Navigation Tag</h2>
 
 <pre>
@@ -277,7 +302,10 @@ Example of a YouTube embed:
 <p>
 The nav element groups navigation links together.
 </p>
+</div>
 
+
+<div class="section">
 <h2>13. Lists</h2>
 
 <pre>
@@ -298,7 +326,10 @@ The nav element groups navigation links together.
 The ul element creates an unordered list, the ol element creates an ordered list,
 and the li element defines a list item.
 </p>
+</div>
 
+
+<div class="section">
 <h2>14. Main Tag</h2>
 
 <pre>
@@ -312,7 +343,10 @@ Website content goes here
 <p>
 The main element contains the primary content of the webpage.
 </p>
+</div>
 
+
+<div class="section">
 <h2>15. Footer Tag</h2>
 
 <pre>
@@ -324,8 +358,11 @@ The main element contains the primary content of the webpage.
 <p>
 The footer element contains information shown at the bottom of the page.
 </p>
+</div>
 
 
+
+<div class="section">
 <h2>16. Strong and Emphasis Tags</h2>
 
 <pre>
@@ -344,9 +381,10 @@ Example:
 <strong>Important Text</strong>
 
 <em>Emphasized Text</em>
+</div>
 
 
-
+<div class="section">
 <h2>17. Blockquote Tag</h2>
 
 <pre>
@@ -366,9 +404,10 @@ Example:
 Education is the most powerful weapon
 which you can use to change the world.
 </blockquote>
+</div>
 
 
-
+<div class="section">
 <h2>18. Address Tag</h2>
 
 <pre>
@@ -390,9 +429,9 @@ Addis Ababa, Ethiopia
 <br>
 Email: student@example.com
 </address>
+</div>
 
-
-
+<div class="section">
 <h2>19. HTML Entities</h2>
 
 <pre>
@@ -414,9 +453,9 @@ HTML entities are used to display reserved characters and symbols.
 <li>&amp; = Ampersand</li>
 <li>&quot; = Quotation mark</li>
 </ul>
+</div>
 
-
-
+<div class="section">
 <h2>20. Comments</h2>
 
 <pre>
@@ -428,13 +467,15 @@ Comments are notes written for developers.
 They are not displayed on the webpage.
 </p>
 <hr>
+
+</div>
 </main>
 <footer>
     <nav>
-        <a href="index.html">Home</a>   |
-        <a href="introduction.html">Introduction</a> |
-        <a href="index2.html">Tutorial vol2</a>  |
-        <a href="Contact.html">Contact</a>
+        <a class="btn" href="index.html">Home</a>
+        <a class="btn" href="introduction.html">Introduction</a> 
+        <a class="btn" href="index2.html">Tutorial vol2</a>  
+        <a class="btn" href="Contact.html">Contact</a>
     </nav>
 </footer>
 </body>

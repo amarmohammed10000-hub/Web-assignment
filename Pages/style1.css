@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&display=swap');
+
+body {
+        background-image: url("../assets/settings2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        line-height: 1.6;
+    }
+header {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px gray;
+}
+.section:hover {
+    box-shadow: 0px 0px 15px gray;
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+
+h1{
+            font-family: 'Corinthia', cursive;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: rgb(1, 1, 15);
+            text-align: center;
+}
+h2 {
+    color: teal;
+    border-bottom: 2px solid teal;
+
+}
+pre {
+
+     background-color: #ececec;
+    padding: 10px;
+    border-radius: 5px;
+    overflow: auto;
+    border-left: 4px solid teal;
+}
+main{
+    max-width:1000px;
+    margin:auto;
+    padding: 20px;
+}
+
+a:hover{
+            color: rgb(130, 117, 0);
+        }
+a:visited{
+            color: rgb(194, 14, 140);
+        }
+.btn{
+            padding: 13px 24px;
+            margin: 3px;
+            background-color: black;
+            color: #00d4d4;;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            cursor: pointer;
+        }
+.btn:visited {
+    color: teal;
+}
+.btn:hover {
+    background-color: teal;
+    color: white;
+}
+
+
