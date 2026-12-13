@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Tutorial - Web Programming</title>
+
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav aria-label="Main navigation">
+            <a class="navbtn" href="index.html">Home</a>
+            <a class="navbtn" href="introduction.html">Introduction</a>
+            <a class="navbtn" href="tutorial.html">Tutorial vol1</a>
+            <a class="navbtn" href="index2.html">Tutorial vol2</a>
+            <a class="navbtn" href="css-tutorial.html">CSS Tutorial</a>
+            <a class="navbtn" href="Contact.html">Contact</a>
+        </nav>
+
+        <h1>Building My First Website: CSS Tutorial</h1>
+
+        <hr>
+
+        <p>
+            After learning the basic concepts of HTML, we can now
+            move on to CSS. In this tutorial, we will discuss how
+            CSS works, how it is written, and how it can be used
+            to improve the appearance and layout of a website.
+        </p>
+
+    </header>
+
+    <main>
+
+        <!-- Introduction to CSS -->
+
+        <section class="section" id="introduction">
+
+            <h2>1. Introduction to CSS</h2>
+
+            <p>
+                CSS stands for Cascading Style Sheets.
+                It is a language used to control the appearance
+                and presentation of HTML elements.
+            </p>
+
+            <p>
+                While HTML defines the structure and content of
+                a webpage, CSS determines how that content
+                should look.
+            </p>
+
+            <p>
+                CSS can control:
+            </p>
+
+            <ul>
+                <li>Text colors</li>
+                <li>Background colors</li>
+                <li>Font sizes and styles</li>
+                <li>Margins and padding</li>
+                <li>Borders and shadows</li>
+                <li>Element positioning</li>
+                <li>Page layouts</li>
+                <li>Responsive website design</li>
+            </ul>
+
+            <h3>Why is CSS important?</h3>
+
+            <p>
+                Without CSS, websites normally appear with the
+                browser's default styling. CSS allows developers
+                to create a more organized and visually appealing
+                website.
+            </p>
+
+            <p>
+                Another advantage is that one external stylesheet
+                can be used to style multiple HTML pages.
+            </p>
+
+        </section>
+
+
+        <!-- CSS Syntax -->
+
+        <section class="section" id="syntax">
+
+            <h2>2. CSS Syntax</h2>
+
+            <p>
+                CSS consists of rules that tell the browser
+                which HTML elements should be styled and
+                how those styles should appear.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>h1 {
+    color: navy;
+    font-size: 32px;
+}</code></pre>
+
+            <h3>Explanation:</h3>
+
+            <ul>
+                <li>
+                    <strong>h1:</strong>
+                    This is the selector. It selects all
+                    h1 elements.
+                </li>
+
+                <li>
+                    <strong>color:</strong>
+                    This property changes the text color.
+                </li>
+
+                <li>
+                    <strong>navy:</strong>
+                    This is the value assigned to the
+                    color property.
+                </li>
+
+                <li>
+                    <strong>font-size:</strong>
+                    This property controls the size
+                    of the text.
+                </li>
+
+                <li>
+                    <strong>32px:</strong>
+                    This specifies the font size
+                    in CSS pixels.
+                </li>
+            </ul>
+
+            <p>
+                The curly brackets contain the declarations.
+                Each declaration normally consists of a
+                property, a colon, a value, and a semicolon.
+            </p>
+
+        </section>
+
+
+        <!-- Ways of Adding CSS -->
+
+        <section class="section" id="adding-css">
+
+            <h2>3. Three Ways of Adding CSS</h2>
+
+            <p>
+                There are three common methods of adding CSS
+                to an HTML document.
+            </p>
+
+            <h3>3.1 Inline CSS</h3>
+
+            <p>
+                Inline CSS is written directly inside
+                an HTML element using the style attribute.
+            </p>
+
+            <pre><code>&lt;p style="color: blue;"&gt;
+    This paragraph is blue.
+&lt;/p&gt;</code></pre>
+
+            <p>
+                The style attribute applies the CSS declaration
+                only to the selected paragraph.
+            </p>
+
+            <h3>3.2 Internal CSS</h3>
+
+            <p>
+                Internal CSS is written inside a style
+                element within the head of an HTML document.
+            </p>
+
+            <pre><code>&lt;style&gt;
+    p {
+        color: green;
+    }
+&lt;/style&gt;</code></pre>
+
+            <p>
+                This rule changes the color of all paragraph
+                elements on that page, unless another
+                applicable rule overrides it.
+            </p>
+
+            <h3>3.3 External CSS</h3>
+
+            <p>
+                External CSS is written in a separate file
+                with the .css extension.
+            </p>
+
+            <p>
+                The stylesheet is connected to an HTML
+                document using the link element.
+            </p>
+
+            <pre><code>&lt;link rel="stylesheet"
+      href="style1.css"&gt;</code></pre>
+
+            <p>
+                In this website, the file named
+                <strong>style1.css</strong> is used
+                to control the appearance of the pages.
+            </p>
+
+            <p>
+                External CSS is generally recommended because
+                the same stylesheet can be reused across
+                multiple pages.
+            </p>
+
+        </section>
+
+
+        <!-- CSS Selectors -->
+
+        <section class="section" id="selectors">
+
+            <h2>4. CSS Selectors</h2>
+
+            <p>
+                Selectors are used to identify the HTML
+                elements that a CSS rule should affect.
+            </p>
+
+            <h3>4.1 Element Selector</h3>
+
+            <pre><code>p {
+    color: red;
+}</code></pre>
+
+            <p>
+                This selector targets every paragraph element.
+            </p>
+
+            <h3>4.2 Class Selector</h3>
+
+            <pre><code>.section {
+    background-color: lightgray;
+}</code></pre>
+
+            <p>
+                A class selector begins with a period.
+                It targets elements that have the specified
+                class attribute.
+            </p>
+
+            <h3>4.3 ID Selector</h3>
+
+            <pre><code>#introduction {
+    color: navy;
+}</code></pre>
+
+            <p>
+                An ID selector begins with a hash symbol.
+                It targets the element with the matching ID.
+                An ID should be unique within the document.
+            </p>
+
+            <h3>4.4 Grouping Selector</h3>
+
+            <pre><code>h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}</code></pre>
+
+            <p>
+                Grouping selectors allow the same declarations
+                to be applied to multiple element types.
+            </p>
+
+            <h3>4.5 Descendant Selector</h3>
+
+            <pre><code>nav a {
+    color: white;
+}</code></pre>
+
+            <p>
+                This selector targets anchor elements
+                located anywhere inside a nav element.
+            </p>
+
+            <h3>4.6 Pseudo-class Selector</h3>
+
+            <pre><code>a:hover {
+    color: orange;
+}</code></pre>
+
+            <p>
+                The hover pseudo-class applies styles when
+                the pointer is positioned over a link.
+            </p>
+
+        </section>
+
+
+        <!-- Cascade and Specificity -->
+
+        <section class="section" id="cascade">
+
+            <h2>5. Cascade and Specificity</h2>
+
+            <p>
+                The word cascading refers to the process
+                browsers use to determine which CSS
+                declarations should apply when multiple
+                rules target the same element.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>p {
+    color: blue;
+}
+
+.highlight {
+    color: red;
+}</code></pre>
+
+            <p>
+                If a paragraph has the class highlight,
+                its text will normally be red because
+                the class selector is more specific
+                than the element selector.
+            </p>
+
+            <p>
+                Specificity considers different types
+                of selectors, including:
+            </p>
+
+            <ol>
+                <li>ID selectors</li>
+                <li>Class, attribute, and pseudo-class selectors</li>
+                <li>Element and pseudo-element selectors</li>
+            </ol>
+
+            <p>
+                When competing declarations have equal
+                importance and specificity, the declaration
+                that appears later generally takes priority.
+            </p>
+
+        </section>
+
+
+        <!-- CSS Colors -->
+
+        <section class="section" id="colors">
+
+            <h2>6. CSS Colors</h2>
+
+            <p>
+                CSS provides several ways to define colors.
+                These include color names, hexadecimal
+                values, RGB, and HSL.
+            </p>
+
+            <h3>Examples:</h3>
+
+            <pre><code>h1 {
+    color: tomato;
+}
+
+h2 {
+    color: #FF6347;
+}
+
+p {
+    color: rgb(255, 99, 71);
+}
+
+footer {
+    background-color: hsl(9, 100%, 64%);
+}</code></pre>
+
+            <p>
+                These examples use different representations
+                of approximately the same color.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Color name:</strong>
+                    Uses a predefined name.
+                </li>
+
+                <li>
+                    <strong>HEX:</strong>
+                    Represents color using hexadecimal values.
+                </li>
+
+                <li>
+                    <strong>RGB:</strong>
+                    Uses red, green, and blue channels.
+                </li>
+
+                <li>
+                    <strong>HSL:</strong>
+                    Uses hue, saturation, and lightness.
+                </li>
+            </ul>
+
+        </section>
+
+
+        <!-- CSS Typography -->
+
+        <section class="section" id="typography">
+
+            <h2>7. CSS Typography</h2>
+
+            <p>
+                Typography refers to the appearance
+                and arrangement of text.
+            </p>
+
+            <p>
+                CSS can control font families, font sizes,
+                font weights, alignment, and spacing.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+}</code></pre>
+
+            <h3>Explanation:</h3>
+
+            <ul>
+                <li>
+                    font-family specifies the typeface.
+                </li>
+
+                <li>
+                    font-size controls the size of text.
+                </li>
+
+                <li>
+                    line-height controls spacing between lines.
+                </li>
+
+                <li>
+                    text-align controls horizontal alignment.
+                </li>
+
+                <li>
+                    font-weight controls the thickness of text.
+                </li>
+
+                <li>
+                    letter-spacing changes the space
+                    between characters.
+                </li>
+            </ul>
+
+        </section>
+
+
+        <!-- Backgrounds and Borders -->
+
+        <section class="section" id="backgrounds">
+
+            <h2>8. Backgrounds, Borders, and Shadows</h2>
+
+            <p>
+                CSS can add backgrounds, borders, rounded
+                corners, and shadows to HTML elements.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>.card {
+    background-color: white;
+    border: 2px solid navy;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}</code></pre>
+
+            <h3>Explanation:</h3>
+
+            <ul>
+                <li>
+                    background-color changes the background.
+                </li>
+
+                <li>
+                    border adds a line around the element.
+                </li>
+
+                <li>
+                    border-radius rounds the corners.
+                </li>
+
+                <li>
+                    box-shadow creates a shadow around
+                    the element.
+                </li>
+            </ul>
+
+        </section>
+
+
+        <!-- Box Model -->
+
+        <section class="section" id="box-model">
+
+            <h2>9. The CSS Box Model</h2>
+
+            <p>
+                Every HTML element is represented as
+                a rectangular box.
+            </p>
+
+            <p>
+                The CSS box model consists of four parts:
+            </p>
+
+            <ol>
+                <li>Content</li>
+                <li>Padding</li>
+                <li>Border</li>
+                <li>Margin</li>
+            </ol>
+
+            <h3>Example:</h3>
+
+            <pre><code>section {
+    width: 300px;
+    padding: 20px;
+    border: 5px solid navy;
+    margin: 30px;
+}</code></pre>
+
+            <h3>Explanation:</h3>
+
+            <ul>
+                <li>
+                    Content is the text or other material
+                    inside the element.
+                </li>
+
+                <li>
+                    Padding creates space between the
+                    content and the border.
+                </li>
+
+                <li>
+                    Border surrounds the content
+                    and padding.
+                </li>
+
+                <li>
+                    Margin creates space outside
+                    the border.
+                </li>
+            </ul>
+
+            <p>
+                With the default content-box sizing,
+                the total visible width in this example
+                is 350px, excluding the margins.
+            </p>
+
+            <h3>Border-box Sizing</h3>
+
+            <pre><code>* {
+    box-sizing: border-box;
+}</code></pre>
+
+            <p>
+                This makes the declared width include
+                the element's padding and border.
+            </p>
+
+        </section>
+
+
+        <!-- Display and Position -->
+
+        <section class="section" id="display">
+
+            <h2>10. Display and Positioning</h2>
+
+            <p>
+                The display property controls how
+                elements participate in the layout.
+            </p>
+
+            <h3>Common Display Values</h3>
+
+            <ul>
+                <li>block</li>
+                <li>inline</li>
+                <li>inline-block</li>
+                <li>none</li>
+                <li>flex</li>
+                <li>grid</li>
+            </ul>
+
+            <h3>Example:</h3>
+
+            <pre><code>.navbtn {
+    display: inline-block;
+    padding: 10px 20px;
+}</code></pre>
+
+            <p>
+                Inline-block allows an element to appear
+                beside other inline elements while accepting
+                width, height, and padding.
+            </p>
+
+            <h3>CSS Positioning</h3>
+
+            <p>
+                The position property determines how
+                an element is positioned.
+            </p>
+
+            <ul>
+                <li>static</li>
+                <li>relative</li>
+                <li>absolute</li>
+                <li>fixed</li>
+                <li>sticky</li>
+            </ul>
+
+            <h3>Sticky Header Example:</h3>
+
+            <pre><code>header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}</code></pre>
+
+            <p>
+                This can keep a header visible at the
+                top of its scrolling area, depending
+                on the surrounding layout.
+            </p>
+
+        </section>
+
+
+        <!-- Flexbox -->
+
+        <section class="section" id="flexbox">
+
+            <h2>11. CSS Flexbox</h2>
+
+            <p>
+                Flexbox is a CSS layout system used
+                to arrange elements along one main axis.
+            </p>
+
+            <p>
+                It is commonly used for navigation bars,
+                rows of cards, and aligning content.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}</code></pre>
+
+            <h3>Explanation:</h3>
+
+            <ul>
+                <li>
+                    display: flex activates Flexbox.
+                </li>
+
+                <li>
+                    justify-content controls alignment
+                    along the main axis.
+                </li>
+
+                <li>
+                    align-items controls alignment
+                    along the cross axis.
+                </li>
+
+                <li>
+                    gap creates spacing between
+                    flex items.
+                </li>
+            </ul>
+
+            <h3>Wrapping Flex Items</h3>
+
+            <pre><code>.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}</code></pre>
+
+            <p>
+                Flex-wrap allows items to move onto
+                another line when there is not
+                enough available space.
+            </p>
+
+        </section>
+
+
+        <!-- CSS Grid -->
+
+        <section class="section" id="grid">
+
+            <h2>12. CSS Grid</h2>
+
+            <p>
+                CSS Grid is a layout system that
+                organizes elements into rows and columns.
+            </p>
+
+            <p>
+                Unlike Flexbox, which primarily works
+                along one axis, Grid can control
+                both rows and columns.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}</code></pre>
+
+            <h3>Explanation:</h3>
+
+            <ul>
+                <li>
+                    display: grid activates CSS Grid.
+                </li>
+
+                <li>
+                    grid-template-columns defines
+                    the column structure.
+                </li>
+
+                <li>
+                    repeat(3, 1fr) creates three
+                    equally sized columns.
+                </li>
+
+                <li>
+                    gap creates spacing between
+                    grid items.
+                </li>
+            </ul>
+
+        </section>
+
+
+        <!-- Responsive Design -->
+
+        <section class="section" id="responsive">
+
+            <h2>13. Responsive Web Design</h2>
+
+            <p>
+                Responsive web design allows a website
+                to adapt to different screen sizes,
+                including phones, tablets, and computers.
+            </p>
+
+            <p>
+                CSS media queries can apply different
+                styles depending on the characteristics
+                of the device or viewport.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+@media (min-width: 768px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}</code></pre>
+
+            <h3>Explanation:</h3>
+
+            <p>
+                On smaller screens, the cards appear
+                in one column.
+            </p>
+
+            <p>
+                When the viewport reaches 768px,
+                the layout changes to three columns.
+            </p>
+
+            <p>
+                This approach is called mobile-first
+                design because the initial styles
+                target smaller screens.
+            </p>
+
+        </section>
+
+
+        <!-- Transitions and Animations -->
+
+        <section class="section" id="animations">
+
+            <h2>14. CSS Transitions and Animations</h2>
+
+            <p>
+                CSS can create visual effects
+                without requiring JavaScript.
+            </p>
+
+            <h3>CSS Transition</h3>
+
+            <pre><code>.button {
+    background-color: orange;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: darkorange;
+}</code></pre>
+
+            <p>
+                The transition property makes the
+                background color change smoothly
+                when the pointer moves over the button.
+            </p>
+
+            <h3>CSS Animation</h3>
+
+            <pre><code>@keyframes pulse {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.1);
+    }
+}
+
+.badge {
+    animation: pulse 1s ease-in-out
+               infinite alternate;
+}</code></pre>
+
+            <p>
+                The keyframes rule defines the
+                different stages of an animation.
+            </p>
+
+            <p>
+                In this example, the element
+                repeatedly increases and decreases
+                in size.
+            </p>
+
+        </section>
+
+
+        <!-- CSS Variables -->
+
+        <section class="section" id="variables">
+
+            <h2>15. CSS Variables</h2>
+
+            <p>
+                CSS custom properties, often called
+                CSS variables, allow developers to
+                store values that can be reused
+                throughout a stylesheet.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>:root {
+    --main-color: navy;
+    --accent-color: orange;
+}
+
+h1 {
+    color: var(--main-color);
+}
+
+button {
+    background-color: var(--accent-color);
+}</code></pre>
+
+            <p>
+                Variables are defined using names
+                beginning with two hyphens.
+            </p>
+
+            <p>
+                The var() function retrieves the
+                value of a custom property.
+            </p>
+
+            <p>
+                This makes it easier to maintain
+                consistent colors and other styles
+                across multiple pages.
+            </p>
+
+        </section>
+
+
+        <!-- CSS Comments -->
+
+        <section class="section" id="comments">
+
+            <h2>16. CSS Comments</h2>
+
+            <p>
+                Comments are used to explain CSS code
+                and make stylesheets easier to understand.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>/* This styles the page heading */
+
+h1 {
+    color: navy;
+}
+
+/*
+This comment can
+span multiple lines.
+*/</code></pre>
+
+            <p>
+                CSS comments begin with /* and end with */.
+                The browser ignores their contents.
+            </p>
+
+        </section>
+
+
+        <!-- Summary -->
+
+        <section class="section" id="summary">
+
+            <h2>17. Summary</h2>
+
+            <p>
+                In this tutorial, we discussed the
+                basic and intermediate concepts of CSS.
+            </p>
+
+            <p>
+                We learned how CSS rules work,
+                how selectors target HTML elements,
+                and how styles control colors,
+                typography, spacing, and layouts.
+            </p>
+
+            <p>
+                We also introduced Flexbox, Grid,
+                responsive design, animations,
+                and CSS variables.
+            </p>
+
+            <p>
+                Understanding these concepts provides
+                a foundation for building websites
+                that are organized, responsive,
+                and visually appealing.
+            </p>
+
+            <h3>Further Practice</h3>
+
+            <p>
+                Try modifying the values inside
+                style1.css and observe how the
+                appearance of your website changes.
+            </p>
+
+            <p>
+                For example, experiment with
+                different background colors,
+                font sizes, padding, and borders.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <hr>
+
+        <nav aria-label="Footer navigation">
+            <a href="index.html">Home</a> |
+            <a href="introduction.html">Introduction</a> |
+            <a href="tutorial.html">Tutorial vol1</a> |
+            <a href="index2.html">Tutorial vol2</a> |
+            <a href="css-tutorial.html">CSS Tutorial</a> |
+            <a href="Contact.html">Contact</a>
+        </nav>
+
+        <p>&copy; 2026 Amar Mohammed</p>
+
+    </footer>
+
+</body>
+
+</html>
