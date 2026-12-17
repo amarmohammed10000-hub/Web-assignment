@@ -1,18 +1,57 @@
 @import url('https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&display=swap');
 
+* {
+    box-sizing: border-box;
+}
 body {
         background-image: url("../assets/settings2.jpg");
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
         background-size: cover;
         background-repeat: no-repeat;
         background-position: center;
         line-height: 1.6;
     }
 header {
-    background-color: rgba(255, 255, 255, 0.8);
-    padding: 10px 20px;
+    
     border-radius: 10px;
+    justify-content: space-between;
+    align-items: left;
+
+    padding: 12px 5%;
+    background-color: #315887;
+    color: white;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.header a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+}
+footer {
+    background-color: #315887;
+    color: white;
+    text-align: left;
+    padding: 10px;
+    bottom: 0;
+    width: 100%;
+}
+.footer a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+}
+.footer :hover {
+    text-decoration: underline;
+    box-shadow: 0px 0px 15px gray;
+    transform: scale(1.01); 
+    transition: 0.3s;
 }
 .header:hover {
+    text-decoration: underline;
     box-shadow: 0px 0px 15px gray;
     transform: scale(1.01);
     transition: 0.3s;
@@ -35,7 +74,7 @@ h1{
             font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
             font-size: 2.5rem;
             margin-bottom: 1rem;
-            color: rgb(1, 1, 15);
+            color: rgb(1, 1, 5);
             text-align: center;
 }
 h2 {
@@ -56,7 +95,11 @@ main{
     margin:auto;
     padding: 20px;
 }
-
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
 a:hover{
             color: rgb(130, 117, 0);
         }
@@ -67,7 +110,7 @@ a:visited{
             padding: 13px 24px;
             margin: 3px;
             background-color: black;
-            color: #00d4d4;;
+            color: #e6e7e7;
             text-decoration: none;
             border-radius: 8px;
             transition: 0.3s ease;
@@ -78,8 +121,8 @@ a:visited{
     color: teal;
 }
 .btn:hover {
-    background-color: teal;
-    color: white;
+    background-color: rgb(128, 9, 0);
+    color: rgb(28, 160, 221);
 }
 
 
