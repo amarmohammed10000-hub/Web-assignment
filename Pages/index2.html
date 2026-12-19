@@ -6,8 +6,8 @@
     <title>HTML Tutorial vol2</title>
     <link rel="stylesheet" href="style1.css">
 </head>
-<body>
-    <header section class="header">
+<body id="Top">
+    <header class="header">
     <nav>
         <a class="btn" href="index.html">Home</a>  
         <a class="btn" href="introduction.html">Introduction</a> 
@@ -26,8 +26,34 @@
         purpose of each section of code.
         </p>
     </div>
+    <div class="section">
+    <h2>Table of Contents</h2>
 
-<div class="section">
+    <p>
+        This tutorial covers 15 additional HTML concepts.
+        Click on any topic below to jump directly to that section.
+    </p>
+
+    <ol>
+        <li><a href="#tables">Tables</a></li>
+        <li><a href="#rowspan-colspan">Rowspan and Colspan</a></li>
+        <li><a href="#description-lists">Description Lists</a></li>
+        <li><a href="#nested-lists">Nested Lists</a></li>
+        <li><a href="#div-tag">Div Tag</a></li>
+        <li><a href="#section-tag">Section Tag</a></li>
+        <li><a href="#article-tag">Article Tag</a></li>
+        <li><a href="#aside-tag">Aside Tag</a></li>
+        <li><a href="#forms">Forms</a></li>
+        <li><a href="#form-controls">Additional Form Controls</a></li>
+        <li><a href="#radio-buttons">Radio Buttons</a></li>
+        <li><a href="#select-option">Select and Option</a></li>
+        <li><a href="#buttons">Buttons</a></li>
+        <li><a href="#accessibility">HTML Accessibility Basics</a></li>
+        <li><a href="#semantic-layout">Semantic Layout Elements</a></li>
+    </ol>
+</div>
+
+<div class="section" id="tables">
 <h2>1. Tables</h2>
 
 <pre>
@@ -142,7 +168,7 @@ An Example of a table is shown above, which represents a weekly timetable with t
     </table>
 </div>
 
-<div class="section">
+<div class="section" id="rowspan-colspan">
 
 <h2>2. Rowspan and Colspan</h2>
 
@@ -163,7 +189,7 @@ Colspan makes a cell span multiple columns.
 </ul>
 </div>
 
-<div class="section">
+<div class="section" id="description-lists">
 <h2>3. Description Lists</h2>
 
 <pre>
@@ -193,7 +219,7 @@ Example:
 </dl>
 </div>
 
-<div class="section">
+<div class="section" id="nested-lists">
 <h2>4. Nested Lists</h2>
 
 <pre>
@@ -224,7 +250,7 @@ Example:
 </ul>
 </div>
 
-<div class="section">
+<div class="section" id="div-tag">
 <h2>5. Div Tag</h2>
 
 <pre>
@@ -247,7 +273,7 @@ This content is grouped together.
 
 </div>
 
-<div class="section">
+<div class="section" id="section-tag">
 <h2>6. Section Tag</h2>
 
 <pre>
@@ -272,7 +298,7 @@ Introduction content
 </section>
 </div>
 
-<div class="section">
+<div class="section" id="article-tag">
 <h2>7. Article Tag</h2>
 
 <pre>
@@ -305,7 +331,7 @@ This project demonstrates HTML concepts including multimedia, forms, and tables.
 </div>
 
 
-<div class="section">
+<div class="section" id="aside-tag">
 <h2>8. Aside Tag</h2>
 
 <pre>
@@ -339,7 +365,7 @@ Example:
 </aside>
 </div>
 
-<div class="section">
+<div class="section" id="forms">
 <h2>9. Forms</h2>
 
 <pre>
@@ -386,7 +412,7 @@ Example:
 </form>
 </div>
 
-<div class="section">
+<div class="section" id="form-controls">
 <h2>10. Additional Form Controls</h2>
 
 <pre>
@@ -462,7 +488,7 @@ Example:
 
 </div>
 
-<div class="section">
+<div class="section" id="radio-buttons">
 <h2>11. Radio Buttons</h2>
 
 <pre>
@@ -485,7 +511,7 @@ Example:
 </div>
 
 
-<div class="section">
+<div class="section" id="select-option">
 <h2>12. Select and Option</h2>
 
 <pre>
@@ -515,7 +541,7 @@ Example:
 </div>
 
 
-<div class="section">
+<div class="section" id="buttons">
 <h2>13. Buttons</h2>
 
 <pre>
@@ -539,39 +565,45 @@ Reset
 </button>
 </div>
 
-<div class="section">
-<h2>14. Description Lists</h2>
+<div class="section" id="accessibility">
+<h2>14. HTML Accessibility Basics</h2>
+
+<p>
+HTML accessibility ensures that websites can be used
+by people with different abilities, including those
+who rely on screen readers or keyboard navigation.
+</p>
+
+<h3>Example:</h3>
 
 <pre>
-&lt;dl&gt;
+&lt;label for="email"&gt;Email:&lt;/label&gt;
+&lt;input type="email" id="email" name="email" required&gt;
 
-&lt;dt&gt;HTML&lt;/dt&gt;
-&lt;dd&gt;Creates webpage structure.&lt;/dd&gt;
-
-&lt;dt&gt;CSS&lt;/dt&gt;
-&lt;dd&gt;Adds styling.&lt;/dd&gt;
-
-&lt;/dl&gt;
+&lt;img src="image.jpg" alt="A student reading a book"&gt;
 </pre>
 
 <p>
-Description lists display terms and definitions.
+This example demonstrates two important accessibility practices.
 </p>
 
-Example:
+<ul>
+<li>The label element describes the input field.</li>
+<li>The for attribute connects the label to the input using its ID.</li>
+<li>The alt attribute provides alternative text for an image.</li>
+<li>The required attribute identifies a field that must be completed before form submission.</li>
+</ul>
 
-<dl>
-<dt>HTML</dt>
-<dd>Creates webpage structure.</dd>
-
-<dt>CSS</dt>
-<dd>Adds styling.</dd>
-</dl>
+<p>
+Using semantic HTML elements, meaningful alternative text,
+proper form labels, and logical heading structures helps
+make websites more accessible.
+</p>
 
 </div>
 
 
-<div class="section">
+<div class="section" id="semantic-layout">
 <h2>15. Semantic Layout Elements</h2>
 
 <pre>
@@ -598,12 +630,13 @@ They improve readability and organization.
 </div>
 
 </main>
-<footer section class="footer">
+<a href="#top" class="back-to-top">↑ Back to Top</a>
+<footer class="footer">
 <nav>
         <a class="btn" href="index.html">Home</a>  
         <a class="btn" href="introduction.html">Introduction</a> 
         <a class="btn" href="tutorial.html">Tutorial Vol. 1</a> 
-        <a class="btn" href="index2.html">Tutorial Vol. 2</a> 
+        <a class="btn" href="Css-tutorial.html">CSS Tutorial</a>
         <a class="btn" href="Contact.html">Contact</a>
     </nav>
 </footer>
